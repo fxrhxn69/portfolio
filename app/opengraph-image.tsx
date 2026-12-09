@@ -19,7 +19,7 @@ export default async function Image() {
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "space-between",
+          justifyContent: "flex-end",
           padding: "72px 84px",
           background: "#000000",
           backgroundImage:
@@ -28,10 +28,7 @@ export default async function Image() {
           fontFamily: "Inter",
         }}
       >
-        <div style={{ display: "flex", fontSize: 30, fontWeight: 400, color: "#2997ff" }}>
-          Creative Visualizer · Dhaka, Bangladesh
-        </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
+        <div style={{ display: "flex", flexDirection: "column", marginBottom: 150 }}>
           <div style={{ display: "flex", fontSize: 54, fontWeight: 300, color: "#a1a1a6", letterSpacing: "-0.02em" }}>
             Portfolio of
           </div>

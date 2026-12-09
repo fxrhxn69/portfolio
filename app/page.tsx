@@ -31,10 +31,7 @@ export default function Home() {
 
       {/* ---------- Hero ---------- */}
       <section className="mx-auto flex min-h-svh max-w-6xl flex-col justify-end px-5 pb-16 pt-28 sm:px-8 sm:pb-24">
-        <Eyebrow>
-          {profile.role} · {profile.location}
-        </Eyebrow>
-        <h1 className="mt-4 text-[56px] font-light leading-[1.02] tracking-[-0.035em] sm:text-[96px] lg:text-[120px]">
+        <h1 className="text-[56px] font-light leading-[1.02] tracking-[-0.035em] sm:text-[96px] lg:text-[120px]">
           {profile.name}
         </h1>
         <p className="mt-6 max-w-2xl text-[21px] leading-snug text-secondary-label sm:text-[26px]">
