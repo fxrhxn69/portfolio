@@ -4,14 +4,28 @@ import "./globals.css"
 import Nav from "@/components/site/nav"
 import SiteBackground from "@/components/site/site-background"
 
+const DESCRIPTION =
+  "Marketing undergraduate and creative visualizer in Dhaka. Brand identity, editorial graphics, visual communication and strategy."
 
 export const metadata: Metadata = {
+  // Absolute base so share previews resolve the image URL on any host.
+  metadataBase: new URL("https://farhan-ahmed.vercel.app"),
   title: {
-    default: "Farhan Ahmed — Creative Visualizer",
+    default: "Portfolio of Farhan Ahmed",
     template: "%s · Farhan Ahmed",
   },
-  description:
-    "Marketing undergraduate and creative visualizer in Dhaka. Brand identity, editorial graphics, visual communication and strategy.",
+  description: DESCRIPTION,
+  openGraph: {
+    title: "Portfolio of Farhan Ahmed",
+    description: DESCRIPTION,
+    siteName: "Portfolio of Farhan Ahmed",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Portfolio of Farhan Ahmed",
+    description: DESCRIPTION,
+  },
 }
 
 export const viewport: Viewport = {
