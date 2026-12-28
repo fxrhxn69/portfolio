@@ -52,8 +52,8 @@ export type Profile = {
   skills: { group: string; items: string[] }[]
   education: { school: string; degree: string; period: string; result: string }[]
   experience: { role: string; org: string; mode?: string; period: string; points: string[] }[]
-  leadership: { role: string; org: string; period: string }[]
-  achievements: { title: string; event: string }[]
+  leadership: { role: string; org: string; period: string; detail?: string }[]
+  achievements: { title: string; event: string; detail?: string }[]
   certifications: { title: string; issuer: string }[]
   sideProjects: SideProject[]
   body: string

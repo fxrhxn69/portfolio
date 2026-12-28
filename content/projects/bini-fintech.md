@@ -4,7 +4,7 @@ order: 2
 category: Visual communication
 role: Creative Visualizer
 org: Bini Fintech
-period: Aug 2025 – Present
+period: Aug 2025 – Dec 2026
 summary: Turning complex financial ideas into visuals people actually understand.
 art: ocean
 seed: 7

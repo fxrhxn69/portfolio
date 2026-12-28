@@ -180,6 +180,7 @@ export default function Home() {
                   <li key={a.event}>
                     <p className="text-[16px] text-foreground">{a.title}</p>
                     <p className="text-[14px] text-secondary-label">{a.event}</p>
+                    {a.detail ? <p className="mt-1 text-[14px] leading-relaxed text-tertiary-label">{a.detail}</p> : null}
                   </li>
                 ))}
               </ul>
@@ -193,6 +194,7 @@ export default function Home() {
                     <p className="text-[14px] text-secondary-label">
                       {l.org} · {l.period}
                     </p>
+                    {l.detail ? <p className="mt-1 text-[14px] leading-relaxed text-tertiary-label">{l.detail}</p> : null}
                   </li>
                 ))}
               </ul>

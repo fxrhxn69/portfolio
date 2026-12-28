@@ -11,22 +11,26 @@ cv: /Farhan-Ahmed-CV.pdf
 stats:
   - value: "1000+"
     label: Editorial graphics shipped on news deadlines
-  - value: "200+"
-    label: Units sold in a brand pilot I co-founded
+  - value: "20%"
+    label: Conversion rate pitching to media companies
   - value: "350+"
     label: People engaged through campus activations
 
 skills:
-  - group: Tools
-    items: [Adobe Photoshop, Figma, Canva, Claude, Antigravity]
-  - group: Craft
-    items: [Graphic design, Brand identity, Humor writing, Communications, Engagement, UI/UX research]
+  - group: Technical
+    items: [Adobe Photoshop, Figma, Canva]
+  - group: AI automation
+    items: [Claude Code, MCP servers, Gemini API, RAG search, Playwright, GitHub Actions]
+  - group: AI tools
+    items: [Google Antigravity, Midjourney, Remotion, Blender with AI, Wispr Flow]
+  - group: Creative
+    items: [Graphic design, Content planning, Communications, Engagement]
 
 education:
   - school: Bangladesh University of Professionals
     degree: BBA in Marketing
-    period: 2024 – 2028
-    result: CGPA 3.82 / 4.00
+    period: 2024 – Present
+    result: CGPA 3.82 / 4.00 (as of 6th semester)
   - school: Notre Dame College
     degree: Higher Secondary Certificate
     period: 2021 – 2023
@@ -37,64 +41,62 @@ education:
     result: GPA 4.67 / 5.00
 
 experience:
-  - role: Co-Founder
-    org: Crayons Ink.
-    period: Sep 2025 – Present
-    points:
-      - Launched a new brand in the education market, selling 200+ units in the pilot with minimal promotion.
-      - Built its identity from scratch (visual guidelines, colors, typography, voice) and led all design and visual strategy across every touchpoint.
   - role: Creative Visualizer
     org: Bini Fintech
     mode: Hybrid
-    period: Aug 2025 – Present
+    period: Aug 2025 – Dec 2026
     points:
-      - Simplified financial concepts for users, producing 150+ graphics that turn complex ideas into clear visuals.
-      - Drove financial literacy activations at 3 universities, engaging 350+ people through campaign content.
+      - Designed 150+ social media and marketing graphics explaining savings, investment and other financial topics.
+      - Developed campaign content for financial literacy programs at 3 universities, engaging 350+ participants.
   - role: Product Associate
     org: Nutshell Labs
     mode: Off-site
     period: Aug 2026 – Dec 2026
     points:
-      - Helped build Palette (design automation) and Compose (writing assistant) through UI/UX research.
-      - Achieved a 20% conversion rate pitching to 5 media companies by leading pitches and coordinating the team.
+      - "Conducted UI/UX research for 2 products: Palette (design automation) and Compose (writing assistant)."
+      - Led product pitches to 5 media companies, achieving a 20% conversion rate, and coordinated the project team.
   - role: Creative Visualizer
     org: Tyger Media
     mode: Off-site
-    period: Nov 2025 – Aug 2026
+    period: Nov 2025 – Dec 2026
     points:
-      - Clarified news for Nutshell Today and Cablgram, producing 1000+ graphics over 250+ hours.
-      - Delivered 37 designs in 5 hours during election coverage with rapid-response breaking-news graphics.
+      - Designed 1000+ editorial graphics for the digital news platforms Nutshell Today and Cablgram.
+      - Produced time-sensitive visuals for breaking news and election coverage while maintaining brand consistency.
   - role: Content Writer, Brand Partnership & PR
     org: Bengal Beats
     mode: Remote
     period: Dec 2024 – May 2025
     points:
-      - Connected brands with Gen-Z through 5 humorous pieces built on memes, trends and cultural references.
-      - Grew social awareness for 3 brands through 7 campaign pieces balancing entertainment and promotion.
+      - Planned and wrote 5 pieces of branded content for Gen-Z audiences, using current social media trends.
+      - Produced 7 campaign content pieces to increase social media brand awareness for 3 client brands.
 
 leadership:
   - role: Head of Creatives
     org: BUP Career Club
     period: 2025 – Present
-  - role: Senior Member
+    detail: Lead creative direction and visual branding for the club's competitions, events and social media.
+  - role: Head of Branding & Marketing
     org: BUP Case Research Club
     period: 2026 – Present
-  - role: Founding Member
-    org: BUP Edgelording
-    period: 2024 – Present
+    detail: Designed and developed the club's official website.
   - role: Campus Ambassador
     org: Stryker Electrolyte Drink
     period: 2025 – 2026
+    detail: Represented the brand on campus and promoted its products to university students.
 
 achievements:
   - title: 2nd Runner-Up
-    event: Sheba Impact Challenge
-  - title: 2nd Runner-Up
-    event: CaseSpecs 2.0, IUT
-  - title: 2nd Runner-Up
     event: Checkmate 3.0, AUST
+    detail: Developed a marketing and distribution strategy for Dabur's Vatika Naturals, targeting 30,000 retail outlets.
+  - title: 2nd Runner-Up
+    event: CaseSpecs 3.0, KUET
+    detail: Developed a regional marketing campaign to increase Helio smartphone awareness among youth in Khulna.
+  - title: 2nd Runner-Up
+    event: Sheba Impact Challenge 2025, Sheba.xyz
+    detail: Proposed an incentive, insurance and career development plan for Sheba.xyz service providers.
   - title: 70% Scholarship
     event: ISCEA Global Supply Chain Case Competition
+    detail: Proposed an AI-based demand forecasting and inventory management solution for an electronics company.
 
 sideProjects:
   - title: Cirkle Arena
@@ -106,9 +108,16 @@ sideProjects:
     sheet: /work/got-bored/cirkle.webp
     art: dusk-blue
     seed: 12
+  - title: EUnity
+    category: Study-in-Europe platform
+    summary: One place for 7,900+ programmes and 1,000+ scholarships across Europe, with AI-powered search.
+    url: https://eunity.vercel.app/
+    cta: Visit EUnity
+    art: ocean
+    seed: 9
   - title: BUP Edgelording
     category: Community
-    summary: A BUP student group I helped start. Campus questions, lost-and-found and the jokes in between.
+    summary: A BUP student community I helped build. Campus questions, lost-and-found and the jokes in between.
     url: https://www.facebook.com/groups/533006135742936
     cta: Visit the group
     art: midnight
@@ -121,4 +130,4 @@ certifications:
     issuer: Grameenphone Academy
 ---
 
-I start with the thinking, not the tool. Before I design anything, I ask who it's for, what they need to understand, and the one thing they should walk away with. That's how a fintech explainer, a breaking-news card and a brand launch all end up clear: the decisions are made before the pixels. I co-founded an education brand that sold 200+ units in its pilot, shipped 1000+ editorial graphics on news deadlines and pitched design tools to media companies.
+I start with the thinking, not the tool. Before I design anything, I ask who it's for, what they need to understand, and the one thing they should walk away with. That's how a fintech explainer, a breaking-news card and a product pitch all end up clear: the decisions are made before the pixels. I designed 1000+ editorial graphics for digital news platforms, led product pitches to media companies and developed AI-powered digital products.

@@ -29,7 +29,7 @@ Newsrooms don't lack ideas, they lack time. Building a polished editorial visual
 
 ## Palette
 
-Palette turns a news photo into a finished editorial graphic. In the design studio you drop in a subject and a background, pick a style from the template library (analog collage, risograph halftone, Bauhaus collage, oil-paint portrait and more) and layer components like overprint, risograph or RGB misregistration. The tool does the heavy lifting, so a newsroom can ship on-brand visuals at the speed of the story.
+Palette turns a news photo into a finished editorial graphic. In the design studio you drop in a subject and a background, pick a style from the template library (analog collage, risograph halftone, Bauhaus collage, oil-paint portrait and more) and layer components like overprint, risograph or RGB misregistration. The tool does the heavy lifting, so a newsroom can ship on-brand visuals at the speed of the story. [Visit Palette](https://designwithpalette.com/login).
 
 ## What I delivered
 
