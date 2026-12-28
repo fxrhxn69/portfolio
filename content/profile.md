@@ -42,6 +42,13 @@ education:
 
 experience:
   - role: Creative Visualizer
+    org: Tyger Media
+    mode: Off-site
+    period: Nov 2025 – Dec 2026
+    points:
+      - Designed 1000+ editorial graphics for the digital news platforms Nutshell Today and Cablgram.
+      - Produced time-sensitive visuals for breaking news and election coverage while maintaining brand consistency.
+  - role: Creative Visualizer
     org: Bini Fintech
     mode: Hybrid
     period: Aug 2025 – Dec 2026
@@ -55,13 +62,6 @@ experience:
     points:
       - "Conducted UI/UX research for 2 products: Palette (design automation) and Compose (writing assistant)."
       - Led product pitches to 5 media companies, achieving a 20% conversion rate, and coordinated the project team.
-  - role: Creative Visualizer
-    org: Tyger Media
-    mode: Off-site
-    period: Nov 2025 – Dec 2026
-    points:
-      - Designed 1000+ editorial graphics for the digital news platforms Nutshell Today and Cablgram.
-      - Produced time-sensitive visuals for breaking news and election coverage while maintaining brand consistency.
   - role: Content Writer, Brand Partnership & PR
     org: Bengal Beats
     mode: Remote
@@ -99,6 +99,13 @@ achievements:
     detail: Proposed an AI-based demand forecasting and inventory management solution for an electronics company.
 
 sideProjects:
+  - title: EUnity
+    category: Study-in-Europe platform
+    summary: One place for 7,900+ programmes and 1,000+ scholarships across Europe, with AI-powered search.
+    url: https://eunity.vercel.app/
+    cta: Visit EUnity
+    art: ocean
+    seed: 9
   - title: Cirkle Arena
     category: Browser game
     summary: A fast, funny 3D party game. Balloons survive, poppers pop. Plays instantly in the browser, no install.
@@ -108,13 +115,13 @@ sideProjects:
     sheet: /work/got-bored/cirkle.webp
     art: dusk-blue
     seed: 12
-  - title: EUnity
-    category: Study-in-Europe platform
-    summary: One place for 7,900+ programmes and 1,000+ scholarships across Europe, with AI-powered search.
-    url: https://eunity.vercel.app/
-    cta: Visit EUnity
-    art: ocean
-    seed: 9
+  - title: BUP Edgelording
+    category: Community
+    summary: A BUP student community I helped build. 930+ posts, 15,500+ comments and 255,000+ reactions in 2026.
+    url: https://www.facebook.com/groups/533006135742936
+    cta: Visit the group
+    art: midnight
+    seed: 21
   - title: CRC Recruitment
     category: Recruitment system
     summary: The registration website for BreakThrough 2026, plus a system to score, shortlist and schedule interviews for 200+ applicants.
@@ -122,13 +129,6 @@ sideProjects:
     cta: Visit the site
     art: cobalt
     seed: 15
-  - title: BUP Edgelording
-    category: Community
-    summary: A BUP student community I helped build. Campus questions, lost-and-found and the jokes in between.
-    url: https://www.facebook.com/groups/533006135742936
-    cta: Visit the group
-    art: midnight
-    seed: 21
 
 certifications:
   - title: Canva Design Essentials
