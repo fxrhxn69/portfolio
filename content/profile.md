@@ -78,7 +78,7 @@ leadership:
   - role: Head of Branding & Marketing
     org: BUP Case Research Club
     period: 2026 – Present
-    detail: Designed and developed the club's official website.
+    detail: Led branding for BreakThrough 2026, the club's first recruitment event, with 250+ registrations, and developed the club's official website.
   - role: Campus Ambassador
     org: Stryker Electrolyte Drink
     period: 2025 – 2026
@@ -115,6 +115,13 @@ sideProjects:
     cta: Visit EUnity
     art: ocean
     seed: 9
+  - title: CRC Recruitment
+    category: Recruitment system
+    summary: The registration website for BreakThrough 2026, plus a system to score, shortlist and schedule interviews for 200+ applicants.
+    url: https://breakthrough.bupcrc.com/
+    cta: Visit the site
+    art: cobalt
+    seed: 15
   - title: BUP Edgelording
     category: Community
     summary: A BUP student community I helped build. Campus questions, lost-and-found and the jokes in between.
