@@ -3,7 +3,7 @@ import Link from "next/link"
 const LINKS = [
   { href: "/#work", label: "Work" },
   // Five links do not fit beside the name on a phone.
-  { href: "/#blender", label: "Blender", wide: true },
+  { href: "/#projects", label: "Projects", wide: true },
   { href: "/#about", label: "About" },
   { href: "/#experience", label: "Experience" },
   { href: "/#contact", label: "Contact" },

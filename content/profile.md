@@ -98,6 +98,58 @@ achievements:
     event: ISCEA Global Supply Chain Case Competition
     detail: Proposed an AI-based demand forecasting and inventory management solution for an electronics company.
 
+projects:
+  - title: Cirkle Arena
+    type: 3D Browser Game
+    owner: Personal Project
+    summary: Developed a browser game with shareable gameplay clips to help the Cirkle brand engage young audiences.
+    url: https://cirkle-arena.vercel.app/
+  - title: Palette
+    type: Design Automation Tool
+    owner: Nutshell Labs
+    summary: Conducted UI/UX research for a tool that turns news photos into finished graphics to cut manual design work.
+    url: https://designwithpalette.com/login
+  - title: EUnity
+    type: Web Platform
+    owner: Personal Project
+    summary: Developed a platform that brings 7,900+ European programmes and 1,000+ scholarships into one searchable place.
+    url: https://eunity.vercel.app/
+  - title: BUP Edgelording
+    type: Online Community
+    owner: Student Project
+    summary: Built a student Facebook community with 930+ posts and 255,000+ reactions in 2026.
+    url: https://www.facebook.com/groups/533006135742936
+  - title: CRC Interview Automation
+    type: Workflow Automation
+    owner: BUP Case Research Club
+    summary: Automated interview check-in and room assignment, saving 35% of the usual time and needing only 1 coordinator.
+  - title: Blender Works
+    type: 3D Short Films
+    owner: Kashful Foundation, BUP Case Research Club
+    summary: Produced 3 New Year films in Blender with AI tools, so each organization could greet its audience with a film of its own.
+    films:
+      - title: First light, 2027
+        client: Kashful Foundation
+        length: 24 s
+        video: /work/blender/kash-field.mp4
+        poster: /work/blender/kash-field.webp
+        width: 720
+        height: 1280
+      - title: Midnight at the desk
+        client: BUP Case Research Club
+        length: 19 s
+        video: /work/blender/midnight-desk.mp4
+        poster: /work/blender/midnight-desk.webp
+        width: 800
+        height: 1000
+      - title: The desk solves 2027
+        client: BUP Case Research Club
+        length: 15 s
+        video: /work/blender/paper-2027.mp4
+        poster: /work/blender/paper-2027.webp
+        width: 800
+        height: 1000
+
 sideProjects:
   - title: EUnity
     category: Study-in-Europe platform
@@ -117,7 +169,7 @@ sideProjects:
     seed: 12
   - title: BUP Edgelording
     category: Community
-    summary: A BUP student community I helped build. 930+ posts, 15,500+ comments and 255,000+ reactions in 2026.
+    summary: A BUP student community I built. 930+ posts, 15,500+ comments and 255,000+ reactions in 2026.
     url: https://www.facebook.com/groups/533006135742936
     cta: Visit the group
     art: midnight
@@ -129,32 +181,6 @@ sideProjects:
     cta: Visit the site
     art: cobalt
     seed: 15
-
-films:
-  - title: First light, 2027
-    client: Kashful Foundation
-    length: 24 s
-    summary: One camera move through a field of kash, from 2026 in the dark to 2027 at sunrise.
-    video: /work/blender/kash-field.mp4
-    poster: /work/blender/kash-field.webp
-    width: 720
-    height: 1280
-  - title: Midnight at the desk
-    client: BUP Case Research Club
-    length: 19 s
-    summary: A quiet desk above the city. The clock turns twelve, the sign lights up and the sky fills.
-    video: /work/blender/midnight-desk.mp4
-    poster: /work/blender/midnight-desk.webp
-    width: 800
-    height: 1000
-  - title: The desk solves 2027
-    client: BUP Case Research Club
-    length: 15 s
-    summary: Stop motion. Scraps of case papers piece the new year together as night turns to morning.
-    video: /work/blender/paper-2027.mp4
-    poster: /work/blender/paper-2027.webp
-    width: 800
-    height: 1000
 
 certifications:
   - title: Canva Design Essentials

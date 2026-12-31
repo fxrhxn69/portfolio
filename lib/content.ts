@@ -55,17 +55,26 @@ export type Profile = {
   leadership: { role: string; org: string; period: string; detail?: string }[]
   achievements: { title: string; event: string; detail?: string }[]
   certifications: { title: string; issuer: string }[]
+  projects: ListedProject[]
   sideProjects: SideProject[]
-  films?: Film[]
   body: string
 }
 
-/** A finished Blender film, shown under "Blender works". Files live in public/work/blender/. */
+/** One line of the "Projects" list, worded like the CV. The case studies in content/projects/ are separate. */
+export type ListedProject = {
+  title: string
+  type: string
+  owner: string
+  summary: string
+  url?: string
+  films?: Film[]
+}
+
+/** A finished film, shown inside its project. Files live in public/work/blender/. */
 export type Film = {
   title: string
   client: string
   length: string
-  summary: string
   video: string
   poster: string
   width: number

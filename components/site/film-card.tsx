@@ -20,6 +20,9 @@ function Control({ label, onClick, children }: { label: string; onClick: () => v
   )
 }
 
+/** Smallest height of a film in the strip. Below this the strip scrolls sideways instead of shrinking. */
+const MIN_HEIGHT = 340
+
 /**
  * A film that plays silently while it is on screen and stops when it leaves.
  * Nothing is downloaded before that. Visitors who ask for less motion or less
@@ -81,8 +84,11 @@ export default function FilmCard({ film }: { film: Film }) {
     video.play().catch(() => {})
   }
 
+  // Each film takes a share of the row that matches its shape, so all of them end up the same height.
+  const ratio = film.width / film.height
+
   return (
-    <li className="min-w-0" style={{ flex: `${film.width / film.height} 1 0%` }}>
+    <li className="snap-start" style={{ flex: `${ratio} 0 0%`, minWidth: Math.floor(ratio * MIN_HEIGHT) }}>
       <div
         className="relative overflow-hidden rounded-2xl border border-separator bg-surface"
         style={{ aspectRatio: `${film.width} / ${film.height}` }}
@@ -112,11 +118,10 @@ export default function FilmCard({ film }: { film: Film }) {
           </Control>
         </div>
       </div>
-      <h3 className="mt-5 text-[19px] tracking-tight text-foreground">{film.title}</h3>
-      <p className="mt-1 text-[14px] text-tertiary-label">
+      <h4 className="mt-4 text-[16px] tracking-tight text-foreground">{film.title}</h4>
+      <p className="mt-0.5 text-[14px] text-tertiary-label">
         {film.client} · {film.length}
       </p>
-      <p className="mt-2 text-[15px] leading-relaxed text-secondary-label">{film.summary}</p>
     </li>
   )
 }

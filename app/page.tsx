@@ -105,26 +105,48 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------- Blender works ---------- */}
-      {profile.films?.length ? (
-        <section id="blender" className="border-t border-separator bg-black/70">
-          <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
-            <Eyebrow>Blender works</Eyebrow>
-            <h2 className="mt-4 text-[40px] font-light leading-[1.08] tracking-[-0.03em] sm:text-[56px]">
-              Short films, built in 3D.
-            </h2>
-            <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-secondary-label">
-              Modelled, lit and rendered in Blender with AI tools. Nothing here was filmed. Turn the sound on.
-            </p>
-            {/* Each film takes a share of the row that matches its shape, so all of them end up the same height. */}
-            <ul className="mx-auto mt-16 flex max-w-[420px] flex-col gap-14 md:max-w-none md:flex-row md:gap-6">
-              {profile.films.map((f) => (
-                <FilmCard key={f.video} film={f} />
-              ))}
-            </ul>
-          </div>
-        </section>
-      ) : null}
+      {/* ---------- Projects ---------- */}
+      <section id="projects" className="border-t border-separator bg-black/70">
+        <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
+          <Eyebrow>Projects</Eyebrow>
+          <h2 className="mt-4 text-[40px] font-light tracking-[-0.03em] sm:text-[56px]">What I&rsquo;ve worked on.</h2>
+          <ul className="mt-12 divide-y divide-separator border-y border-separator">
+            {profile.projects.map((p) => (
+              <li key={p.title} className="py-8">
+                <div className="flex items-start justify-between gap-6">
+                  <div>
+                    <h3 className="text-[21px] tracking-tight text-foreground">{p.title}</h3>
+                    <p className="mt-0.5 text-[14px] text-tertiary-label">
+                      {p.type} · {p.owner}
+                    </p>
+                  </div>
+                  {p.url ? (
+                    <a
+                      href={p.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="-mt-1.5 inline-flex min-h-11 shrink-0 items-center text-[15px] text-blue hover:underline hover:underline-offset-4"
+                    >
+                      Visit
+                      <span aria-hidden="true">&nbsp;↗</span>
+                      <span className="sr-only"> {p.title} (opens in a new tab)</span>
+                    </a>
+                  ) : null}
+                </div>
+                <p className="mt-3 max-w-3xl text-[16px] leading-relaxed text-secondary-label">{p.summary}</p>
+                {p.films ? (
+                  // On a phone the films run off the edge and scroll sideways.
+                  <ul className="-mx-5 mt-8 flex snap-x scroll-px-5 gap-4 overflow-x-auto px-5 [scrollbar-width:none] sm:-mx-8 sm:scroll-px-8 sm:px-8 md:mx-0 md:max-w-3xl md:scroll-px-0 md:px-0">
+                    {p.films.map((f) => (
+                      <FilmCard key={f.video} film={f} />
+                    ))}
+                  </ul>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       {/* ---------- About ---------- */}
       <section id="about" className="border-t border-separator bg-black/70">
