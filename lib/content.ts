@@ -56,7 +56,20 @@ export type Profile = {
   achievements: { title: string; event: string; detail?: string }[]
   certifications: { title: string; issuer: string }[]
   sideProjects: SideProject[]
+  films?: Film[]
   body: string
+}
+
+/** A finished Blender film, shown under "Blender works". Files live in public/work/blender/. */
+export type Film = {
+  title: string
+  client: string
+  length: string
+  summary: string
+  video: string
+  poster: string
+  width: number
+  height: number
 }
 
 /** Things made for fun, shown under "Got bored?". They link out instead of to a case study. */

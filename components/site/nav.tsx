@@ -2,6 +2,8 @@ import Link from "next/link"
 
 const LINKS = [
   { href: "/#work", label: "Work" },
+  // Five links do not fit beside the name on a phone.
+  { href: "/#blender", label: "Blender", wide: true },
   { href: "/#about", label: "About" },
   { href: "/#experience", label: "Experience" },
   { href: "/#contact", label: "Contact" },
@@ -16,7 +18,7 @@ export default function Nav() {
         </Link>
         <ul className="flex items-center sm:gap-2">
           {LINKS.map((l) => (
-            <li key={l.href}>
+            <li key={l.href} className={l.wide ? "hidden sm:block" : undefined}>
               <Link
                 href={l.href}
                 className="inline-flex min-h-11 items-center rounded-full px-1.5 text-[13px] text-secondary-label transition-colors hover:text-foreground sm:px-3 sm:text-[14px]"

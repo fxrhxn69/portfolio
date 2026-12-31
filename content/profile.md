@@ -130,6 +130,32 @@ sideProjects:
     art: cobalt
     seed: 15
 
+films:
+  - title: First light, 2027
+    client: Kashful Foundation
+    length: 24 s
+    summary: One camera move through a field of kash, from 2026 in the dark to 2027 at sunrise.
+    video: /work/blender/kash-field.mp4
+    poster: /work/blender/kash-field.webp
+    width: 720
+    height: 1280
+  - title: Midnight at the desk
+    client: BUP Case Research Club
+    length: 19 s
+    summary: A quiet desk above the city. The clock turns twelve, the sign lights up and the sky fills.
+    video: /work/blender/midnight-desk.mp4
+    poster: /work/blender/midnight-desk.webp
+    width: 800
+    height: 1000
+  - title: The desk solves 2027
+    client: BUP Case Research Club
+    length: 15 s
+    summary: Stop motion. Scraps of case papers piece the new year together as night turns to morning.
+    video: /work/blender/paper-2027.mp4
+    poster: /work/blender/paper-2027.webp
+    width: 800
+    height: 1000
+
 certifications:
   - title: Canva Design Essentials
     issuer: Canva Design School

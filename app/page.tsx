@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { getProfile, getProjects } from "@/lib/content"
 import ProjectFolder from "@/components/site/project-folder"
+import FilmCard from "@/components/site/film-card"
 import Footer from "@/components/site/footer"
 import Intro from "@/components/site/intro"
 import SideFolder from "@/components/site/side-folder"
@@ -103,6 +104,27 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      {/* ---------- Blender works ---------- */}
+      {profile.films?.length ? (
+        <section id="blender" className="border-t border-separator bg-black/70">
+          <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
+            <Eyebrow>Blender works</Eyebrow>
+            <h2 className="mt-4 text-[40px] font-light leading-[1.08] tracking-[-0.03em] sm:text-[56px]">
+              Short films, built in 3D.
+            </h2>
+            <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-secondary-label">
+              Modelled, lit and rendered in Blender with AI tools. Nothing here was filmed. Turn the sound on.
+            </p>
+            {/* Each film takes a share of the row that matches its shape, so all of them end up the same height. */}
+            <ul className="mx-auto mt-16 flex max-w-[420px] flex-col gap-14 md:max-w-none md:flex-row md:gap-6">
+              {profile.films.map((f) => (
+                <FilmCard key={f.video} film={f} />
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
 
       {/* ---------- About ---------- */}
       <section id="about" className="border-t border-separator bg-black/70">
