@@ -123,6 +123,7 @@ projects:
     type: Workflow Automation
     owner: BUP Case Research Club
     summary: Automated interview check-in and room assignment, saving 35% of the usual time and needing only 1 coordinator.
+    url: https://docs.google.com/spreadsheets/d/1QqsdOxcF9nbxyJ7mOT8V34aJFQD7peM_pI9kD63AmeY/view
   - title: Blender Works
     type: 3D Short Films
     owner: Kashful Foundation, BUP Case Research Club
